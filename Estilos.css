@@ -1,0 +1,266 @@
+/* === RESETEO BÁSICO === */
+* {
+  margin: 0; /* Elimina los márgenes por defecto */
+  padding: 0; /* Elimina los rellenos por defecto */
+  box-sizing: border-box; /* Hace que el ancho total incluya padding y bordes */
+}
+
+/* === CONFIGURACIÓN GLOBAL === */
+html {
+  scroll-behavior: smooth; /* Permite desplazamiento suave entre secciones */
+}
+
+body {
+ 
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+  line-height: 1.6; /* Espaciado entre líneas legible */
+  color: #040a02; /* Color de texto principal */
+}
+
+/* === ENCABEZADO Y NAVEGACIÓN === */
+header {
+  background-color: #0a1309; /* Fondo oscuro del encabezado */
+  padding: 1rem; /* Espaciado interno */
+  position: fixed; /* Fija el encabezado en la parte superior */
+  width: 100%; /* Ocupa todo el ancho */
+  top: 0; /* Se alinea al borde superior */
+  z-index: 1000; /* Se mantiene por encima de otros elementos */
+}
+
+nav {
+  display: flex; /* Usa flexbox para distribuir los elementos */
+  justify-content: space-between; /* Espacia logo y menú */
+  align-items: center; /* Centra verticalmente los elementos */
+  max-width: 1200px; /* Limita el ancho del contenido */
+  margin: 0 auto; /* Centra el contenido en pantalla */
+}
+
+.logo {
+  color: white; /* Color del texto del logo */
+  font-size: 1.5rem; /* Tamaño del texto */
+  font-weight: bold; /* Texto en negrita */
+}
+
+nav ul {
+  display: flex; /* Menú horizontal */
+  list-style: none; /* Quita los puntos de la lista */
+  gap: 2rem; /* Espacio entre enlaces */
+}
+
+nav a {
+  color: white; /* Enlaces en blanco */
+  text-decoration: none; /* Quita subrayado */
+  transition: color 0.3s ease; /* Efecto suave al cambiar color */
+}
+
+nav a:hover {
+  color: #ffd700; /* Color dorado al pasar el cursor */
+}
+
+/* === SECCIÓN PRINCIPAL (HERO) === */
+#hero {
+  height: 100vh; /* Ocupa toda la altura de la pantalla */
+  background: linear-gradient(rgba(8, 8, 8, 0.5), rgba(0, 0, 0, 0.5)), 
+  url("imagenes/Fondo.png"); /* Imagen con capa oscura encima */
+  background-size: cover; /* La imagen cubre todo el fondo */
+  background-position: center; /* Centra la imagen */
+  display: flex; /* Centra los elementos */
+  flex-direction: column; /* Ordena verticalmente */
+  justify-content: center; /* Centra verticalmente */
+  align-items: center; /* Centra horizontalmente */
+  color: white; /* Texto blanco */
+  padding: 2rem; /* Espaciado interno */
+}
+
+#hero h1 {
+  font-size: 3.5rem; /* Título grande */
+  margin-bottom: 1rem; /* Separación inferior */
+}
+
+#hero p {
+  font-size: 1.5rem; /* Subtítulo mediano */
+  margin-bottom: 2rem; /* Separación inferior */
+}
+
+.cta-button {
+  background-color: #ff6700; /* Botón naranja */
+  color: #ffffff; /* Texto blanco */
+  border:#0a1309; /* Sin borde */
+  padding: 1rem 2rem; /* Espaciado interno */
+  font-size: 1.2rem; /* Tamaño del texto */
+  border-radius: 5px; /* Bordes redondeados */
+  cursor: pointer; /* Cursor tipo mano */
+  transition: transform 0.3s ease; /* Efecto al pasar el cursor */
+}
+
+.cta-button:hover {
+  transform: scale(1.05); /* Efecto zoom suave */
+}
+
+/* === SECCIÓN ARTISTAS === */
+#artistas {
+  padding: 3rem 2rem; /* Espaciado general */
+  background-color: #f5f5f5; /* Fondo gris claro */
+}
+
+#artistas h2 {
+  text-align: center; /* Centra el título */
+  margin-bottom: 3rem; /* Espaciado inferior */
+  font-size: 2.5rem; /* Tamaño del título */
+}
+
+.artistas-grid {
+  display: grid; /* Distribución en cuadrícula */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Adaptable */
+  gap: 2rem; /* Espacio entre tarjetas */
+  margin: 2rem auto; /* Centrado */
+}
+
+.artista-card {
+  background-color: #ffffff; /* Fondo blanco */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  overflow: hidden; /* Oculta exceso de imagen */
+}
+
+.artista-card img {
+  width: 100%; /* Imagen ocupa todo el ancho */
+  height: 250px; /* Altura uniforme */
+  object-fit: cover; /* Mantiene proporción */
+}
+
+.artista-card h3 {
+  text-align: center; /* Centra el nombre del artista */
+  margin: 1rem 0; /* Espaciado vertical */
+}
+
+.artista-card p {
+  padding: 0 1rem 1rem; /* Espaciado interior */
+  text-align: center; /* Centra el texto */
+  color: #666666; /* Gris medio */
+}
+
+/* === SECCIÓN ENTRADAS === */
+#entradas {
+  padding: 3rem 2rem; /* Espaciado general */
+}
+
+#entradas h2 {
+  text-align: center; /* Centra el título */
+  margin-bottom: 2.5rem; /* Espaciado inferior */
+  font-size: 2.5rem; /* Tamaño del título */
+}
+
+.entradas-grid {
+  display: grid; /* Cuadrícula */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Adaptable */
+  gap: 2rem; /* Espacio entre tarjetas */
+  margin: 2rem auto; /* Centrado */
+  padding: 1rem; /* Espaciado interno */
+}
+
+.entrada-card {
+  background-color: #ffffff; /* Fondo blanco */
+  border-radius: 10px; /* Bordes redondeados */
+  padding: 2rem; /* Espaciado interno */
+  text-align: center; /* Centra el contenido */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Sombra */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transiciones suaves */
+}
+
+.entrada-card.destacada {
+  background-color: #1a1a1a; /* Fondo oscuro para destacar */
+  color: #ffffff; /* Texto blanco */
+  border: 2px solid #ff6700; /* Borde naranja */
+}
+
+.entrada-card:hover {
+  transform: translateY(-8px) scale(1.02); /* Eleva y agranda un poco */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* Sombra más fuerte */
+}
+
+.entrada-card h3 {
+  margin-bottom: 1rem; /* Espaciado inferior */
+}
+
+.precio {
+  font-size: 2rem; /* Tamaño grande */
+  font-weight: bold; /* Negrita */
+  color: #ffd700; /* Dorado */
+  margin-bottom: 1rem; /* Espaciado inferior */
+}
+
+.entrada-card ul {
+  list-style: none; /* Sin viñetas */
+  margin-bottom: 1.5rem; /* Espaciado inferior */
+}
+
+.entrada-card li {
+  margin-bottom: 0.5rem; /* Espacio entre ítems */
+}
+
+.entrada-card button {
+  background-color: #ffd700; /* Botón dorado */
+  color: black; /* Texto negro */
+  border: none; /* Sin borde */
+  padding: 0.8rem 1.5rem; /* Espaciado */
+  border-radius: 5px; /* Bordes redondeados */
+  cursor: pointer; /* Cursor tipo mano */
+  transition: transform 0.3s ease; /* Transición suave */
+}
+
+.entrada-card button:hover {
+  transform: scale(1.05); /* Efecto de agrandar */
+}
+
+/* === PIE DE PÁGINA === */
+.footer-content {
+  background-color: #1a1a1a; /* Fondo oscuro */
+  display: grid; /* Cuadrícula adaptable */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsivo */
+  gap: 2rem; /* Espaciado entre secciones */
+  max-width: 1200px; /* Ancho máximo corregido (antes 1800px era excesivo) */
+  margin: auto; /* Centrado */
+  padding: 2rem; /* Espaciado interno */
+}
+
+.footer-section h4 {
+  margin-bottom: 1rem; /* Espaciado inferior */
+  color: white; /* Texto blanco */
+}
+
+.social-links {
+  display: flex; /* Distribuye enlaces en fila */
+  gap: 1rem; /* Espaciado entre íconos/enlaces */
+}
+
+.social-links a {
+  color: white; /* Enlaces en blanco */
+  text-decoration: none; /* Sin subrayado */
+}
+
+.footer-bottom {
+  text-align: center; /* Centra el texto final */
+  padding: 2rem; /* Espaciado */
+  background-color: #111; /* Fondo más oscuro (corregido: antes era rojo fuerte) */
+  color: white; /* Texto blanco */
+}
+
+/* === RESPONSIVIDAD (pantallas pequeñas) === */
+@media (max-width: 768px) {
+  header {
+    position: static; /* Quita el encabezado fijo en móvil */
+  }
+
+  nav {
+    flex-direction: column; /* Apila elementos del menú */
+    gap: 1rem; /* Espaciado entre ellos */
+  }
+
+  nav ul {
+    flex-direction: column; /* Convierte el menú en vertical */
+    text-align: center; /* Centra los enlaces */
+  }
+}

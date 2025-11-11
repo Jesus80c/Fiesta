@@ -1,0 +1,103 @@
+<!DOCTYPE html> <!-- Declara el tipo de documento HTML5 -->
+<html lang="es"> <!-- Elemento raíz; lang="es" indica que el contenido está en español -->
+<head> <!-- Cabecera del documento: metadatos, enlaces a estilos, título, etc. -->
+    <meta charset="UTF-8"> <!-- Define la codificación de caracteres (UTF-8) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace la página responsiva en móviles -->
+    <title>Festival de Verano 2025</title> <!-- Título que aparece en la pestaña del navegador -->
+    <link rel="stylesheet" href="Estilos.css"> <!-- Enlace al archivo CSS externo para estilos -->
+</head>
+<body> <!-- Cuerpo del documento: aquí va el contenido visible -->
+    <header> <!-- Cabecera del sitio: normalmente contiene logo y navegación -->
+        <nav> <!-- Elemento de navegación principal -->
+            <div class="logo" ><img src="imagenes/img1.png" alt="Artista 1" width="100" height="50" style="display: block; margin: 0 auto;"> </div> <!-- Contenedor del logo o nombre del evento -->
+            <ul> <!-- Lista de enlaces de navegación -->
+                <li><a href="#hero">Inicio</a></li> <!-- Enlace que lleva a la sección "hero" -->
+                <li><a href="#artistas">Hogar</a></li> <!-- Enlace que lleva a la sección "artistas" -->
+                <li><a href="#entradas">Entradas</a></li> <!-- Enlace que lleva a la sección "entradas" -->
+                <li><a href="#contacto">Contacto</a></li> <!-- Enlace que lleva al pie de página (contacto) -->
+            </ul>
+        </nav>
+    </header>
+
+    <main> <!-- Contenedor principal del contenido de la página -->
+        <!-- Sección principal -->
+        <section id="hero"> <!-- Sección destacada (banner) con id "hero" -->
+            <h1>Festival de Verano 2025</h1> <!-- Título principal de la página/evento -->
+            <p>El evento musical más esperado del año</p> <!-- Texto descriptivo breve -->
+            <button class="cta-button">Comprar Entradas</button> <!-- Llamada a la acción (botón) -->
+        </section>
+
+        <!-- Sección de artistas -->
+        <section id="artistas"> <!-- Sección con listado de artistas -->
+            <h2>Artistas Destacados</h2> <!-- Subtítulo de la sección -->
+            <div class="artistas-grid"> <!-- Contenedor tipo grid para las tarjetas de artistas -->
+                <div class="artista-card"> <!-- Tarjeta individual de un artista -->
+                    <img src="imagenes/img1.png" alt="Artista 1"> <!-- Imagen del artista con texto alternativo -->
+                    <h3>Artista 1</h3> <!-- Nombre del artista -->
+                    <p>Pop / Rock</p> <!-- Género o descripción breve -->
+                </div>
+                <div class="artista-card"> <!-- Segunda tarjeta de artista -->
+                    <img src="imagenes/img2.png" alt="Artista 2"> <!-- Imagen del segundo artista -->
+                    <h3>Artista 2</h3> <!-- Nombre del segundo artista -->
+                    <p>Pop / Rock</p> <!-- Género o descripción -->
+                </div>
+                <div class="artista-card"> <!-- Tercera tarjeta de artista -->
+                    <img src="imagenes/img3.png" alt="Artista 3"> <!-- Imagen del tercer artista -->
+                    <h3>Artista 3</h3> <!-- Nombre del tercer artista -->
+                    <p>Pop / Rock</p> <!-- Género o descripción -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de entradas -->
+        <section id="entradas"> <!-- Sección dedicada a los tipos de entradas -->
+            <h2>Tipos de Entradas</h2> <!-- Subtítulo -->
+            <div class="entradas-grid"> <!-- Contenedor tipo grid para tarjetas de entrada -->
+                <div class="entrada-card"> <!-- Tarjeta de la entrada básica -->
+                    <h3>Entrada Básica</h3> <!-- Nombre del tipo de entrada -->
+                    <p class="precio">$500.00</p> <!-- Precio (clase para estilo) -->
+                    <ul> <!-- Lista de beneficios/elementos incluidos -->
+                        <li>Acceso al festival</li> <!-- Beneficio 1 -->
+                        <li>Conciertos principales</li> <!-- Beneficio 2 -->
+                        <li>Área general</li> <!-- Beneficio 3 -->
+                    </ul>
+                    <button>Comprar</button> <!-- Botón para comprar esta entrada -->
+                </div>
+
+                <div class="entrada-card destacada"> <!-- Tarjeta de la entrada VIP; clase "destacada" para estilos especiales -->
+                    <h3>Entrada VIP</h3> <!-- Nombre del tipo de entrada VIP -->
+                    <p class="precio">$1000.00</p> <!-- Precio VIP -->
+                    <ul> <!-- Lista de beneficios VIP -->
+                        <li>Acceso VIP al festival</li> <!-- Beneficio VIP 1 -->
+                        <li>Foto con los artistas</li> <!-- Beneficio VIP 2 -->
+                        <li>Área exclusiva</li> <!-- Beneficio VIP 3 -->
+                    </ul>
+                    <button>Comprar</button> <!-- Botón para comprar VIP -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer id="contacto"> <!-- Pie de página; id "contacto" para enlaces desde navegación -->
+        <div class="footer-content"> <!-- Contenedor principal del footer -->
+            <div class="footer-section"> <!-- Sección de contacto dentro del footer -->
+                <h4>Contacto</h4> <!-- Título pequeño -->
+                <p>Email: <a href="mailto:cristian@gmail.com">cristian@gmail.com</a></p> <!-- Enlace mailto para correo -->
+                <p>Teléfono: 844 253 3649</p> <!-- Teléfono de contacto -->
+            </div>
+
+            <div class="footer-section"> <!-- Otra sección del footer para redes sociales -->
+                <h4>Síguenos</h4> <!-- Título -->
+                <a href="#">Instagram</a> <!-- Enlace a Instagram (placeholder '#') -->
+                <a href="#">Facebook</a> <!-- Enlace a Facebook (placeholder '#') -->
+                <a href="#">X</a> <!-- Enlace a Twitter (placeholder '#') -->
+            </div>
+        </div>
+
+        <div class="footer-bottom"> <!-- Fila inferior del footer para derechos y copyright -->
+            <p>&copy; Todos los derechos reservados - Festival 2025</p> <!-- Texto de copyright -->
+        </div>
+    </footer>
+</body>
+</html>
